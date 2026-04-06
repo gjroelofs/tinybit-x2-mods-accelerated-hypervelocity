@@ -1,0 +1,17 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "xenonauts-:-GC-::-item/weapon/ballistic_shotgun_v2.json",
+            "$t": "ar_Template"
+        },
+        "Name": "ballistic_shotgun_v2",
+        "_components": [
+            { "_min": 0.0, "_val": 5.0, "_max": 100.0, "$t": "ArmourPenetration" },
+            { "_min": 0.0, "_val": 12.0, "_max": 3.402823E+38, "$t": "LongRange" },
+            { "_min": 0.0, "_val": 12.0, "_max": 3.402823E+38, "$t": "ShortRange" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

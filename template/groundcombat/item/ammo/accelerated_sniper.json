@@ -1,0 +1,40 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "GC-::-masters/item/ammo.json",
+            "$t": "ar_Template"
+        },
+        "Name": "accelerated_sniper",
+        "_components": [
+            { "$content": "ballistic", "$t": "AmmoID" },
+            { "$content": "accelerated_sniper", "$t": "AmmoStandard" },
+            { "$content": "Accelerated Sniper Slug", "$t": "Name" },
+            { "$content": "GC-::-ui/item/ammo/ammo_ballistic_sniper.png", "$t": "Portrait" },
+            {
+                "$content": [
+                    {
+                        "Elements": [
+                            [1.0, {
+                                "Value": {
+                                    "Parent": {
+                                        "$content": "ST-::-item/ammo/accelerated_sniper.json",
+                                        "$t": "ar_Template"
+                                    },
+                                    "_components": [
+                                        { "_min": 0.0, "_val": 1.0, "_max": Infinity, "$t": "Quantity" }
+                                    ]
+                                },
+                                "$t": "0"
+                            }]
+                        ]
+                    }
+                ],
+                "$t": "RecoveredItems"
+            },
+            { "_min": 0.0, "_val": 1.0, "_max": 1.0, "$t": "Shots" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

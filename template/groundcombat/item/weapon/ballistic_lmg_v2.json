@@ -1,0 +1,17 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "xenonauts-:-GC-::-item/weapon/ballistic_lmg_v2.json",
+            "$t": "ar_Template"
+        },
+        "Name": "ballistic_lmg_v2",
+        "_components": [
+            { "_min": 0.0, "_val": 8.0, "_max": 100.0, "$t": "ArmourPenetration" },
+            { "_min": 0.0, "_val": 24.0, "_max": 3.402823E+38, "$t": "LongRange" },
+            { "_min": 0.0, "_val": 25.0, "_max": 3.402823E+38, "$t": "SuppressionDamage" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

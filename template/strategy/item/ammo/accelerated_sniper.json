@@ -1,0 +1,16 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "ST-::-masters/items/ammo/ammo.json",
+            "$t": "ar_Template"
+        },
+        "Name": "accelerated_sniper",
+        "_components": [
+            { "$content": "Accelerated Sniper Slug", "$t": "Name" },
+            { "$content": "A single high-density ferromagnetic slug for the Accelerated Sniper Rifle. The extreme velocity allows it to punch through almost any armor.", "$t": "Description" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}

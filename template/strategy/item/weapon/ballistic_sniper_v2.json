@@ -1,0 +1,1 @@
+{"version":"0.1.0","asset":{"Parent":{"$content":"xenonauts-:-ST-::-item/weapon/ballistic_sniper_v2.json","$t":"ar_Template"},"Name":"ballistic_sniper_v2","_components":[{"$content":"ST-::-item/ammo/accelerated_sniper.json","$t":"DefaultAmmo","$valuetypekey":"ar_Template"}],"$t":"4"},"$t":"15"}

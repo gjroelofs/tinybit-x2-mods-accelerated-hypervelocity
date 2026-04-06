@@ -1,0 +1,13 @@
+{
+    "version": "0.0.4",
+    "asset": {
+        "Name": "Accelerated Hypervelocity Overhaul",
+        "UID": "b7e3a1f2-9c4d-48e6-a5b0-7f2d1e8c3a69",
+        "Description": "Reworks accelerated weapons into hypervelocity kinetics: extended range, higher armor penetration, and a devastating railgun sniper with a single-shot magazine. Makes accelerated research more distinguished from lasers.",
+        "Author": "Tiny Bit",
+        "Tags": ["Mod", "Balance", "Weapons"],
+        "Version": "1.0.0",
+        "$type": "Common.Content.DataStructures.ContentPackManifest"
+    },
+    "$type": "Common.Content.DataStructures.VersionedAsset"
+}

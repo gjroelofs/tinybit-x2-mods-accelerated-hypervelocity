@@ -1,0 +1,19 @@
+{
+    "version": "0.1.0",
+    "asset": {
+        "Parent": {
+            "$content": "xenonauts-:-GC-::-item/weapon/ballistic_sniper_v2.json",
+            "$t": "ar_Template"
+        },
+        "Name": "ballistic_sniper_v2",
+        "_components": [
+            { "$content": ["accelerated_sniper"], "$t": "CompatibleAmmo" },
+            { "_min": 0.0, "_val": 60.0, "_max": 3.402823E+38, "$t": "Damage" },
+            { "_min": 0.0, "_val": 18.0, "_max": 100.0, "$t": "ArmourPenetration" },
+            { "_min": 0.0, "_val": 30.0, "_max": 3.402823E+38, "$t": "LongRange" },
+            { "_min": 0.0, "_val": 40.0, "_max": 3.402823E+38, "$t": "SuppressionDamage" }
+        ],
+        "$t": "4"
+    },
+    "$t": "15"
+}
